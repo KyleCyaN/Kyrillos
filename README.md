@@ -118,6 +118,18 @@ Kyrillos/
 └─ CMakeLists.txt Build entry point
 ```
 
+### Support
+
+If Kyrillos is useful to you, you can support its development with a USDT donation — thank you!
+
+<img src="assets/usdt-trc20.png" alt="USDT (TRC20) deposit" width="300">
+
+```
+TKYJPBaETtCQthFSb962BnJSNZRP8Q7wLh
+```
+
+> ⚠️ Send only USDT on the **Tron (TRC20)** network to this address. Sending another asset, or using another network, may cause permanent loss.
+
 ### License
 
 Released under the [MIT License](LICENSE), Copyright © 2026 KyleCyaN.
@@ -230,6 +242,18 @@ Kyrillos/
 ├─ config.ini     默认配置模板
 └─ CMakeLists.txt 构建入口
 ```
+
+### 赞助支持
+
+如果 Kyrillos 对你有帮助，欢迎通过 USDT 赞助支持开发，感谢！
+
+<img src="assets/usdt-trc20.png" alt="USDT（TRC20）收款" width="300">
+
+```
+TKYJPBaETtCQthFSb962BnJSNZRP8Q7wLh
+```
+
+> ⚠️ 请只向此地址转入 **波场 (TRC20)** 网络的 USDT。转入其他币种或使用其他网络可能导致资金永久丢失。
 
 ### 许可证
 
