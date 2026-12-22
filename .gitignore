@@ -1,0 +1,30 @@
+# CLion
+.ai/
+.idea/
+
+cmake-build-debug*/
+cmake-build-release*/
+
+languages/generated/
+
+# CMake FetchContent cache
+.cmake-fc-cache/
+
+# C++
+*.exe
+*.o
+*.obj
+*.pdb
+*.out
+*.log
+*.cer
+*.pfx
+
+# Visual Studio / local CMake presets
+.vs/
+CMakeUserPresets.json
+cmake-build-vs*/
+
+
+
+

@@ -1,0 +1,57 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 21,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "vs2022-x64",
+      "displayName": "Visual Studio 2022 x64",
+      "description": "Native .sln with isolated Debug and Release outputs",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/cmake-build-vs2022",
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Windows"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "vs2022-debug",
+      "configurePreset": "vs2022-x64",
+      "configuration": "Debug",
+      "targets": [
+        "Injector"
+      ]
+    },
+    {
+      "name": "vs2022-release",
+      "configurePreset": "vs2022-x64",
+      "configuration": "Release",
+      "targets": [
+        "Injector"
+      ]
+    },
+    {
+      "name": "vs2022-relwithdebinfo",
+      "configurePreset": "vs2022-x64",
+      "configuration": "RelWithDebInfo",
+      "targets": [
+        "Injector"
+      ]
+    },
+    {
+      "name": "vs2022-minsizerel",
+      "configurePreset": "vs2022-x64",
+      "configuration": "MinSizeRel",
+      "targets": [
+        "Injector"
+      ]
+    }
+  ]
+}

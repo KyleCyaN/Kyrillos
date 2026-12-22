@@ -1,0 +1,3 @@
+// Configured by CMake; use the SVG-derived icon at its absolute path.
+#define IDI_ICON1 1
+IDI_ICON1 ICON "@KYRILLOS_ICON_FILE@"
