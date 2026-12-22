@@ -17,6 +17,8 @@
 > Kyrillos is an educational reverse-engineering / game-modification project targeting *Modern Combat 5* (the Windows Store build). It injects a DLL into the running game process to alter the game's local behavior.
 > Use it only on your own device, for learning and research, in single-player or offline settings. Using tools like this in online multiplayer generally violates a game's Terms of Service and may get your account banned. **You alone are responsible for how you use it.** The project is provided AS IS under the MIT License, with no warranty of any kind.
 
+**Community:** Join the [Discord server](https://discord.gg/ekpgEnF3mR) for releases, help, bug reports and feature ideas.
+
 ### What it is
 
 Kyrillos has two main executables:
@@ -141,6 +143,8 @@ Released under the [MIT License](LICENSE), Copyright © 2026 KyleCyaN.
 > ⚠️ **免责声明**
 > Kyrillos 是一个面向游戏《现代战争 5》(Modern Combat 5, Windows 商店版) 的学习性逆向工程 / 游戏修改项目。它会把一个 DLL 注入到正在运行的游戏进程中，以此修改游戏的本地行为。
 > 请仅在你自己的设备、单机或离线环境中用于学习和研究。在联机对战中使用此类工具通常违反游戏的服务条款，可能导致账号封禁等后果。**使用后果完全由使用者自行承担。** 本项目以 MIT 协议原样 (AS IS) 提供，不附带任何担保。
+
+**交流社区：** 欢迎加入 [Discord 服务器](https://discord.gg/ekpgEnF3mR)，获取新版本、寻求帮助、反馈问题和提出建议。
 
 ### 这是什么
 
